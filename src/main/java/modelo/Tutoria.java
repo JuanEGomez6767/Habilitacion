@@ -16,7 +16,7 @@ public class Tutoria {
     private String franjaE;
     private String estadoT;
 
-    public Tutoria(String codigoE, String nombreE, int Semestre, String nomMateria, String franjaE, String estadoT) {
+    public Tutoria(String codigoE, String nombreE, int Semestre, String nomMateria, String franjaE) {
         this.codigoE = codigoE;
         this.nombreE = nombreE;
         this.Semestre = Semestre;

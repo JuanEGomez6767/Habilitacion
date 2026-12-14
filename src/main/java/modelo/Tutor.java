@@ -28,7 +28,15 @@ public class Tutor {
         this.estado = "ACTIVO";
         this.tutorias = new ArrayList<>();
     }
-
+    public boolean tieneCupo()
+    {
+        if (cupo>0)
+        {
+            return true;
+        }
+        return false;
+    }
+    
     public String getCodigo() {
         return codigo;
     }
@@ -84,5 +92,7 @@ public class Tutor {
     public void setTutorias(ArrayList<Tutoria> tutorias) {
         this.tutorias = tutorias;
     }
+
+  
     
 }
