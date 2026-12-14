@@ -52,8 +52,18 @@ public class ControladorTutorias implements ActionListener {
      * Nunca debe lanzar una excepcion: el modelo se encarga de rechazar el -1.
      */
     private int leerEntero(String texto) {
-        System.out.println("Implementar leerEntero");
-        return -1;
+        if (texto.isEmpty())
+        {
+            return -1;
+        }
+        for (int i= 0; i<texto.length(); i++)
+        {
+            if (!Character.isDigit(texto.charAt(i)))
+                    {
+                        return -1;
+                    }
+        }
+      return Integer.parseInt(texto);
     }
 
 }
