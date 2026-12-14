@@ -59,7 +59,7 @@ public class CentroTutorias {
        }
        Tutor t = new Tutor(codigo, nombre, materia, franja, cupos);
        tutores.add(t);
-       return "El tutor con el codigo " + codigo + "ha sido registrado";
+       return "El tutor con el codigo " + codigo + " ha sido registrado";
     }
     // RF1. Tutores - boton "Ver estado"
     public String verEstado() {
@@ -67,7 +67,15 @@ public class CentroTutorias {
     }
     // RF2. Agendar tutoria - boton "Agendar tutoria"
     public String agendarTutoria(String codigoEstudiante, String nombre, int semestre, String materia, String franja) {
-        return "agendarTutoria: sin implementar";
+        if (codigoEstudiante.trim().isEmpty())
+        {
+            return "ERROR, el codigo esta vacio";
+        }
+        if (nombre.trim().isEmpty())
+        {
+            return "ERROR, el nombre esta vacio";
+        }
+        return "e;";
     }
     // RF3. Ausencia de tutor - boton "Registrar ausencia"
     public String registrarAusencia(String codigo) {

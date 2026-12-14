@@ -24,5 +24,65 @@ public class Tutoria {
         this.franjaE = franjaE;
         this.estadoT = estadoT;
     }
-    
+     public boolean estaVigente()
+     {
+        if (estadoT.equals("PROGRAMADA"))
+        {
+            return true;
+        }
+        if (estadoT.equals("REASIGNADA"))
+        {
+            return true;
+        }
+        return false;
+     }
+
+    public String getCodigoE() {
+        return codigoE;
+    }
+
+    public void setCodigoE(String codigoE) {
+        this.codigoE = codigoE;
+    }
+
+    public String getNombreE() {
+        return nombreE;
+    }
+
+    public void setNombreE(String nombreE) {
+        this.nombreE = nombreE;
+    }
+
+    public int getSemestre() {
+        return Semestre;
+    }
+
+    public void setSemestre(int Semestre) {
+        this.Semestre = Semestre;
+    }
+
+    public String getNomMateria() {
+        return nomMateria;
+    }
+
+    public void setNomMateria(String nomMateria) {
+        this.nomMateria = nomMateria;
+    }
+
+    public String getFranjaE() {
+        return franjaE;
+    }
+
+    public void setFranjaE(String franjaE) {
+        this.franjaE = franjaE;
+    }
+
+    public String getEstadoT() {
+        return estadoT;
+    }
+
+    public void setEstadoT(String estadoT) {
+        this.estadoT = estadoT;
+    }
+     
 }
